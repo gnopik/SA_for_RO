@@ -63,7 +63,7 @@ The results were computed with:
 
 If you use this code, please cite the paper:
 
-> [Authors] ([Year]). Sensitivity analysis in real options studies: a practical workflow. Extended abstract, Annual International Real Options Conference.
+> Stepanov, R. & Kozlova, M. (2027). Sensitivity analysis in real options studies: a practical workflow. Extended abstract, Annual International Real Options Conference.
 
 and the SimDec package:
 
