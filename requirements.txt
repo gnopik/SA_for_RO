@@ -1,0 +1,6 @@
+simdec==1.5.2
+numpy
+pandas
+scipy
+matplotlib
+jupyter
